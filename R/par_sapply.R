@@ -55,7 +55,12 @@ if(!requireNamespace("pbapply", quietly=TRUE))
   }
 
 # Number of cores to use: 
-if(is.null(nc)) nc <- parallel::detectCores()
+if(is.null(nc))
+  {
+  nc <- if(requireNamespace("parallelly", quietly=TRUE))
+    unname(parallelly::availableCores()) else parallel::detectCores()
+  if(is.na(nc) || nc < 1L) nc <- 1L
+  }
 
 # Progress bar?
 if(isFALSE(pb))
