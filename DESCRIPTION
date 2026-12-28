@@ -6,7 +6,7 @@ Date: 2026-04-17
 Imports: grDevices, graphics, stats, utils, abind
 Suggests: RColorBrewer, pbapply, knitr, rmarkdown, gstat, RCurl, colorspace, 
           vioplot, spatstat.geom, ade4, nortest, rstudioapi, 
-          leaflet, leaflet.extras, zoo, R.utils
+          leaflet, leaflet.extras, zoo, R.utils, parallelly, testthat
 Authors@R: person(given="Berry", family="Boessenkool",
                   role=c("aut", "cre"), email="berry-b@gmx.de")
 Maintainer: Berry Boessenkool <berry-b@gmx.de>
