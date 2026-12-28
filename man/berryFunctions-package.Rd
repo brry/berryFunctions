@@ -44,6 +44,11 @@ Useful links:
 \author{
 \strong{Maintainer}: Berry Boessenkool \email{berry-b@gmx.de}
 
+Authors:
+\itemize{
+  \item Berry Boessenkool \email{berry-b@gmx.de}
+}
+
 
 Berry Boessenkool, \email{berry-b@gmx.de}, 2011-2017
 }
