@@ -9,3 +9,5 @@ funs.odt
 ExampleTestLogs
 ^CRAN-SUBMISSION$
 .github/
+^\.positai$
+^\.claude$
